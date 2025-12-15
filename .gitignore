@@ -1,0 +1,13 @@
+dataset/
+*.zip
+*.rar
+*.7z
+*.mp4
+*.avi
+*.jpg
+*.png
+*.npy
+*.pt
+*.pth
+yoloenv/
+runs/x
